@@ -1,16 +1,17 @@
-import React from "react";
+import { connect } from "react-redux";
 import Home from "../components/home";
+import { addToCart, removeToCart } from '../Services/Actions/Action';
 
+const mapStateTooProps = state => ({
+    cardData: state.cardItems.cardData
+});
 
-function HomeContainer(){
+const mapDispathchToProps = dispatch => ({
+    addToCartHandler: data => dispatch(addToCart(data)),
+    removeToCartHandler: data => dispatch(removeToCart(data))
+});
 
-    return(
-        <>
-          <div>
-            <Home/>
-          </div>
-        </>
-    )
-}
-
-export default HomeContainer;
+export default connect(
+    mapStateTooProps,
+    mapDispathchToProps
+)(Home);

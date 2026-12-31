@@ -1,11 +1,12 @@
 
 body {
     background-color: white;
-     color: black;
+    color: black;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 html, body {
     margin: 0;
     padding: 0;
@@ -13,22 +14,23 @@ html, body {
 }
 
 #root {
-  max-width: 100%;
-  margin: 0;
-  padding: 0;
-  border: none;
-  text-align: left;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    text-align: left;
 }
 
 /* Cart wrapper */
 .cart-wrapper {
-  align-items: center;
-  height: 150px;
-  width: 500px;
-  border: 1px solid #ccc;
-  margin-left: 10%;
-
+    align-items: center;
+    height: 150px;
+    width: 500px;
+    border: 1px solid #ccc;
+    margin-left: 10%;
 }
+
+/* Header Cart */
 .add-to-cart {
     position: absolute;
     right: 1%;
@@ -43,25 +45,53 @@ html, body {
 
 /* Image */
 .img-wrapper img {
-  width: 100px;
-  margin-top: -10px;
+    width: 100px;
+    margin-top: -10px;
 }
 
 /* Common item style */
 .item {
-  float: left;
-  width: 120px;
-  padding: 20px;
-  height: 60px;
-  display: inline-block;
+    float: left;
+    width: 120px;
+    padding: 20px;
+    height: 60px;
+    display: inline-block;
 }
 
-/* Button */
-.btn-wrapper button {
-  background-color: orange;
-  border: 0px;
-  padding: 8px;
-  border-radius: 4px;
-  color: #fff;
-  box-shadow: #444 0px 1px 4px;
+/* Button wrapper */
+.btn-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Add To Cart Button */
+.btn-wrapper .add-btn {
+    background-color: orange;
+    border: none;
+    padding: 8px;
+    border-radius: 4px;
+    color: white;
+    box-shadow: #444 0px 1px 4px;
+    cursor: pointer;
+}
+
+/* Remove To Cart Button */
+.btn-wrapper .remove-btn {
+    background-color: red;
+    border: none;
+    padding: 8px;
+    border-radius: 4px;
+    color: white;
+    box-shadow: #444 0px 1px 4px;
+    cursor: pointer;
+}
+
+/* Hover */
+.btn-wrapper .add-btn:hover {
+    background-color: darkorange;
+}
+
+.btn-wrapper .remove-btn:hover {
+    background-color: darkred;
 }
